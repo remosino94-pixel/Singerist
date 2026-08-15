@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #000000;
+    min-height: 100vh;
+    padding: 40px 20px;
+    color: #333;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #1a1a1a;
+    border-radius: 15px;
+    padding: 40px 30px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    border-bottom: 3px solid #ffd700;
+    padding-bottom: 20px;
+}
+
+.song-title {
+    font-size: 2.5em;
+    color: #ffd700;
+    margin-bottom: 10px;
+    font-style: italic;
+    font-weight: 300;
+    letter-spacing: 2px;
+}
+
+.artist-info {
+    font-size: 0.95em;
+    color: #aaa;
+    font-weight: 500;
+    letter-spacing: 1px;
+}
+
+.album-section {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 30px;
+    background: #000;
+    border-radius: 12px;
+    border: 3px solid #ffd700;
+}
+
+.album-cover {
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    border: 5px solid white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    object-fit: cover;
+}
+
+.audio-player {
+    width: 100%;
+    margin-top: 20px;
+}
+
+.player-controls {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    font-size: 1.5em;
+}
+
+.control {
+    cursor: pointer;
+    color: #ffd700;
+    transition: transform 0.2s;
+    user-select: none;
+}
+
+.control:hover {
+    transform: scale(1.2);
+}
+
+.lyrics-container {
+    line-height: 2;
+    text-align: center;
+}
+
+.verse {
+    margin-bottom: 25px;
+}
+
+.verse p {
+    font-size: 0.95em;
+    color: #ddd;
+    margin-bottom: 8px;
+}
+
+.chorus {
+    margin-bottom: 30px;
+    padding: 20px;
+    background: #2a2a2a;
+    border-left: 4px solid #ffd700;
+    border-radius: 5px;
+}
+
+.chorus p {
+    font-size: 0.95em;
+    color: #fff;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        padding: 20px 15px;
+    }
+
+    .song-title {
+        font-size: 2em;
+    }
+
+    .album-cover {
+        width: 150px;
+        height: 150px;
+    }
+
+    .lyrics-container {
+        line-height: 1.8;
+    }
+
+    .verse p, .chorus p {
+        font-size: 0.9em;
+    }
+}
